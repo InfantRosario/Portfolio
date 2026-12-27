@@ -109,7 +109,7 @@ export const projects: Project[] = [
     ],
     github: PRIVATE,
     demo: PLACEHOLDER,
-    preview: "/project/CognitiveSpacx.png",
+    preview: "/project/cognitive.png",
   },
   {
     id: "agency-website",
